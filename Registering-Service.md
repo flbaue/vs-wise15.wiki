@@ -50,10 +50,11 @@ In order to easily locate services we should use clear uniq names like
 - "SuperTeamDiceService"
 - "SuperTeamBoardsService"
 - "SuperTeamBanksService"
+- "SuperTeamEventsService"
 - etc..
 
 ## service type
-The service type must be one of these ```["dice","jail","games","boards","player","banks", etc...]```. please check the documentation on this.
+The service type must be one of these ```["dice","jail","games","boards","player","banks","events", etc...]```. please check the documentation on this.
 
 ## uri
 The URI should be like this ``https://vs-docker.informatik.haw-hamburg.de/cnt/{IP-address}/{Port}```
