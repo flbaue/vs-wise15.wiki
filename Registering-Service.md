@@ -49,6 +49,7 @@ In order to easily locate services we should use clear uniq names like
 - "SuperTeamGamesService"
 - "SuperTeamDiceService"
 - "SuperTeamBoardsService"
+- "SuperTeamBanksService"
 - etc..
 
 ## service type
