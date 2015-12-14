@@ -60,6 +60,7 @@ The service type must be one of these ```["dice","jail","games","boards","player
 The URI should be like this ``https://vs-docker.informatik.haw-hamburg.de/ports/{Port}/```
 
 The Port consist of ```1{HAW-Account-Number}{Docker-Folder-Number}```
+
 For Example: 
 ```
 HAW-Account: AAA555
