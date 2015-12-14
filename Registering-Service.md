@@ -57,7 +57,7 @@ In order to easily locate services we should use clear uniq names like
 The service type must be one of these ```["dice","jail","games","boards","player","banks","events", etc...]```. please check the documentation on this.
 
 ## uri
-The URI should be like this ``https://vs-docker.informatik.haw-hamburg.de/ports/{Port}/```
+The URI should be like this ```https://vs-docker.informatik.haw-hamburg.de/ports/{Port}```
 
 The Port consist of ```1{HAW-Account-Number}{Docker-Folder-Number}```
 
