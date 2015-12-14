@@ -51,10 +51,11 @@ In order to easily locate services we should use clear uniq names like
 - "SuperTeamBoardsService"
 - "SuperTeamBanksService"
 - "SuperTeamEventsService"
+- "SuperTeamBrokersService"
 - etc..
 
 ## service type
-The service type must be one of these ```["dice","jail","games","boards","player","banks","events", etc...]```. please check the documentation on this.
+The service type must be one of these ```["dice","jail","games","boards","player","banks","events", "brokers", etc...]```. please check the documentation on this.
 
 ## uri
 The URI should be like this ```https://vs-docker.informatik.haw-hamburg.de/ports/{Port}```
@@ -75,4 +76,5 @@ Docker: docker_2
 - BanksService 2: docker_3
 - BoardsService: docker_4
 - EventsService: docker_5
+- BrokersService: docker_6
 - etc...
