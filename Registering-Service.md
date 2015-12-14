@@ -57,7 +57,21 @@ In order to easily locate services we should use clear uniq names like
 The service type must be one of these ```["dice","jail","games","boards","player","banks","events", etc...]```. please check the documentation on this.
 
 ## uri
-The URI should be like this ``https://vs-docker.informatik.haw-hamburg.de/cnt/{IP-address}/{Port}```
+The URI should be like this ``https://vs-docker.informatik.haw-hamburg.de/ports/{Port}/```
 
-The IP-address can be checked with ```String ip = InetAddress.getLocalHost().getHostAddress();```
-For Spark the port is usually ```4567```
+The Port consist of ```1{HAW-Account-Number}{Docker-Folder-Number}```
+For Example: 
+```
+HAW-Account: AAA555
+Docker: docker_2
+=> Port: 15552
+```
+
+## docker folder
+- DiceService: docker_0
+- GamesService: docker_1
+- BanksService 1: docker_2
+- BanksService 2: docker_3
+- BoardsService: docker_4
+- EventsService: docker_5
+- etc...
